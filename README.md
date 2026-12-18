@@ -1,17 +1,23 @@
 
+
 <div align="center">
 
-# Pedro Ciríaco
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102D48,100:0077B6&height=220&section=header&text=Pedro%20Cir%C3%ADaco&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20UFC&descSize=18&descAlignY=58"
+  width="100%"
+/>
 
-### Software Engineering Student
+<br/>
 
-**Federal University of Ceará · UFC**
-
-Quixadá, Ceará, Brazil
-
-[![GitHub](https://img.shields.io/badge/GitHub-Pedro--ciriaco-181717?style=for-the-badge&logo=github)](https://github.com/Pedro-ciriaco)
+<a href="https://github.com/Pedro-ciriaco">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineering+student+%F0%9F%8E%93;Learning+Java+%26+C%2B%2B;Building+projects+and+solving+problems;Object-Oriented+Programming+%7C+Git"
+    alt="Typing SVG"
+  />
+</a>
 
 </div>
+
 
 ---
 
